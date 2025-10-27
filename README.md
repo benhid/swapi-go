@@ -10,7 +10,7 @@ Make sure you have the following installed:
 
 - **Go** 1.25+
 - **Docker** and **Docker Compose** (optional)
-- [`jq`](https://stedolan.github.io/jq/) (optional, for parsing JSON in example commands)
+- [`jq`](https://jqlang.org) (optional, for parsing JSON in example commands)
 
 ### Build & Run
 
